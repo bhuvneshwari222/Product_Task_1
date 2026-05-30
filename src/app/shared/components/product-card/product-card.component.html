@@ -1,0 +1,14 @@
+<mat-card class="container mt-4">
+    <mat-card-title>{{getProdObj.prodName}}</mat-card-title>
+    <mat-card-content>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis dignissimos, quaerat ducimus quibusdam qui natus dolore minus non similique voluptatem.
+           <strong class="text-success">{{getProdObj.prodStatus}}</strong>
+        </p>
+    </mat-card-content>
+    <mat-divider></mat-divider>
+    <mat-card-actions>
+        <button (click)="updateStatus(prodStatus.Inprogress)" mat-raised-button color="primary">InProgress</button>
+        <button (click)="updateStatus(prodStatus.Dispatched)" mat-raised-button color="primary">Dispatched</button>
+        <button (click)="updateStatus(prodStatus.Delivered)" mat-raised-button color="primary">Delivered</button>
+    </mat-card-actions>
+</mat-card>
